@@ -1,0 +1,49 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.dSYM
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+parallele/.DS_Store
+.DS_Store
+
+# Image files
+*.gif
+
+# VS Code ignore
+*.vscode
+
+# Data file
+*.dat
+*.log
+*.aux
+Partitionnement/TP_PROG_EF/plot/plot.pdf
+*.gz
+Partitionnement/TP_PROG_EF/Fem
